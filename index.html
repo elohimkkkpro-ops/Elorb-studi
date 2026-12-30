@@ -1,0 +1,418 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ELORB STUDIO - Création de sites web, applications et solutions numériques.">
+<title>ELORB STUDIO | Digital Agency</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f8f6;
+  color: #171717;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+header {
+  border-bottom: 1px solid #e4e4e0;
+  background: #f8f8f6;
+}
+
+nav {
+  height: 75px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: #888;
+}
+
+.links {
+  display: flex;
+  gap: 25px;
+}
+
+.links a {
+  color: #333;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.hero {
+  padding: 110px 0;
+  max-width: 850px;
+}
+
+.tag {
+  color: #777;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-size: clamp(43px, 8vw, 78px);
+  line-height: 1.08;
+  letter-spacing: -3px;
+  margin-bottom: 25px;
+}
+
+h1 span {
+  color: #888;
+}
+
+.hero p {
+  max-width: 600px;
+  color: #666;
+  font-size: 17px;
+  margin-bottom: 30px;
+}
+
+.button {
+  display: inline-block;
+  background: #171717;
+  color: white;
+  padding: 14px 25px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.button:hover {
+  background: #444;
+}
+
+section {
+  padding: 85px 0;
+  border-top: 1px solid #e4e4e0;
+}
+
+.label {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #888;
+  margin-bottom: 15px;
+}
+
+h2 {
+  font-size: clamp(30px, 5vw, 45px);
+  margin-bottom: 35px;
+  letter-spacing: -1px;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.service {
+  padding: 30px;
+  border: 1px solid #deded8;
+  background: white;
+}
+
+.number {
+  color: #999;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.service h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.service p {
+  color: #777;
+  font-size: 14px;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.project {
+  background: #e9e9e4;
+  padding: 35px;
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.project small {
+  color: #777;
+  letter-spacing: 1px;
+}
+
+.project h3 {
+  font-size: 27px;
+}
+
+.project p {
+  color: #666;
+  font-size: 14px;
+}
+
+.about {
+  max-width: 750px;
+}
+
+.about p {
+  color: #666;
+  font-size: 17px;
+  margin-bottom: 18px;
+}
+
+.contact {
+  background: #171717;
+  color: white;
+  padding: 65px 35px;
+}
+
+.contact .label {
+  color: #aaa;
+}
+
+.contact p {
+  color: #bbb;
+  margin-bottom: 25px;
+}
+
+.contact .button {
+  background: white;
+  color: #171717;
+}
+
+footer {
+  padding: 25px 0;
+  color: #777;
+  font-size: 13px;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+@media(max-width: 700px) {
+  .links {
+    gap: 12px;
+  }
+
+  .links a {
+    font-size: 12px;
+  }
+
+  .hero {
+    padding: 75px 0;
+  }
+
+  .services,
+  .projects {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    letter-spacing: -2px;
+  }
+
+  footer {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav class="container">
+    <div class="logo">ELORB<span> STUDIO.</span></div>
+
+    <div class="links">
+      <a href="#services">Services</a>
+      <a href="#projects">Projets</a>
+      <a href="#about">Studio</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<div class="container">
+  <div class="hero">
+    <div class="tag">Digital studio · Côte d'Ivoire</div>
+
+    <h1>
+      Nous créons le digital de <span>demain.</span>
+    </h1>
+
+    <p>
+      Nous imaginons et développons des expériences
+      numériques modernes pour les entreprises,
+      les entrepreneurs et les créateurs.
+    </p>
+
+    <a href="#contact" class="button">
+      Démarrer un projet ↗
+    </a>
+  </div>
+</div>
+
+<section id="services">
+  <div class="container">
+
+    <div class="label">01 — EXPERTISES</div>
+    <h2>Nos services.</h2>
+
+    <div class="services">
+
+      <div class="service">
+        <div class="number">01 / WEB</div>
+        <h3>Développement web</h3>
+        <p>
+          Création de sites web modernes,
+          rapides et adaptés à tous les écrans.
+        </p>
+      </div>
+
+      <div class="service">
+        <div class="number">02 / APP</div>
+        <h3>Applications</h3>
+        <p>
+          Conception d'applications numériques
+          pour répondre à des besoins réels.
+        </p>
+      </div>
+
+      <div class="service">
+        <div class="number">03 / AI</div>
+        <h3>Intelligence artificielle</h3>
+        <p>
+          Intégration de solutions intelligentes
+          dans les projets numériques.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="container">
+
+    <div class="label">02 — PORTFOLIO</div>
+    <h2>Nos projets.</h2>
+
+    <div class="projects">
+
+      <div class="project">
+        <small>CONCEPT · WEBSITE</small>
+        <div>
+          <h3>Nova Business</h3>
+          <p>Concept de site vitrine professionnel.</p>
+        </div>
+      </div>
+
+      <div class="project">
+        <small>CONCEPT · EDUCATION</small>
+        <div>
+          <h3>EduConnect</h3>
+          <p>Concept de plateforme éducative.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <p style="color:#888;font-size:12px;margin-top:15px;">
+      Projets de démonstration.
+    </p>
+
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+
+    <div class="label">03 — À PROPOS</div>
+    <h2>Une vision. Une ambition.</h2>
+
+    <div class="about">
+      <p>
+        ELORB STUDIO est un studio numérique indépendant
+        tourné vers la création et l'innovation.
+      </p>
+
+      <p>
+        Notre objectif est de transformer les idées
+        en solutions numériques utiles, accessibles
+        et professionnelles.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+
+    <div class="contact">
+      <div class="label">04 — CONTACT</div>
+
+      <h2>Construisons quelque chose ensemble.</h2>
+
+      <p>
+        Vous avez une idée ou un projet ?
+        Contactez notre studio.
+      </p>
+
+      <a
+        class="button"
+        href="mailto:elohimkouabenan314@gmail.com?subject=Projet%20ELORB%20STUDIO"
+      >
+        Nous contacter ↗
+      </a>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="container">
+  <div>© 2026 ELORB STUDIO. Tous droits réservés.</div>
+  <div>Digital ideas. Real solutions.</div>
+</footer>
+
+</body>
+</html>
